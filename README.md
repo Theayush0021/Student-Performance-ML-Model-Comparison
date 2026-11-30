@@ -1,4 +1,4 @@
-# Student Performance ML Model Comparison
+# Student Performance ML Model Comparison.
 
 ## Project Overview
 
