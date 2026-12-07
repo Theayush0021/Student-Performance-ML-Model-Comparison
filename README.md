@@ -1,7 +1,6 @@
 # Student Performance ML Model Comparison.
 
 ## Project Overview
-
 This project compares five Machine Learning classification algorithms using the StudentsPerformance dataset to predict student performance.
 
 ## Machine Learning Algorithms
